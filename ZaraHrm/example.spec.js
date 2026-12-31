@@ -1,6 +1,6 @@
 import {test, expect} from '@playwright/test';
 
-test ('Search google chrome', async ({page}) => {
+test ('Search zarahrm ongoogle chrome', async ({page}) => {
     await page.goto('https://www.google.com/');
     
     await expect(page).toHaveTitle(/Google/);
